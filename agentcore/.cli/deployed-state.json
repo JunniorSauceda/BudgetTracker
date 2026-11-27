@@ -1,0 +1,10 @@
+{
+  "targets": {
+    "default": {
+      "stackArn": "arn:aws:cloudformation:us-east-1:807406012657:stack/AgentCore-SmartMoney-default/98548830-ea86-11f1-ba7c-0affc1f184ff",
+      "resources": {
+        "credentials": {}
+      }
+    }
+  }
+}
